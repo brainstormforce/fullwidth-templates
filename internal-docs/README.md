@@ -7,7 +7,7 @@
 | Key | Value |
 |-----|-------|
 | **Plugin Name** | Fullwidth Page Templates |
-| **Version** | 1.2.0 |
+| **Version** | 1.2.1 |
 | **Text Domain** | fullwidth-templates |
 | **Main File** | `fullwidth-page-template.php` |
 | **PHP Files** | 13 |

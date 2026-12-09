@@ -2,3 +2,8 @@
 	width: 100%;
 	float: none;
 }
+
+/* Astra Theme */
+.fpt-template.fpt-template-astra.page-template-template-page-builder-no-sidebar-php #content > .ast-container {
+	display: block;
+}

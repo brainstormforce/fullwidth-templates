@@ -3,8 +3,8 @@
 **Tags:** full width, fullwidth, template, beaver builder, elementor, genesis, primer, full width template, remove sidebar, page builder  
 **Donate link:** https://www.paypal.me/BrainstormForce  
 **Requires at least:** 4.2  
-**Tested up to:** 7.1  
-**Stable tag:** 1.2.0  
+**Tested up to:** 7.2  
+**Stable tag:** 1.2.1  
 **License:** GPLv2 or later  
 **License URI:** http://www.gnu.org/licenses/gpl-2.0.html  
 
@@ -87,6 +87,12 @@ Check Screenshots for more details.
 5. Blank - No Header / Footer Template
 
 ## Changelog ##
+
+### 1.2.1 ###
+- Improvement: Compatibility with WordPress 7.2.
+- Improvement: Template styles now refresh in visitors' browsers right after a plugin update, instead of being served from an old cache.
+- Fix: Astra theme - Content blocks appeared side by side instead of one below the other on the "FW No Sidebar" and "FW Fullwidth" templates.
+- Fix: Astra theme - The "FW Fullwidth" template did not stretch the content to the full width of the screen.
 
 ### 1.2.0 ###
 - Fix: Fixed PHP notice by delaying text domain loading for Fullwidth Template plugin until the init action.

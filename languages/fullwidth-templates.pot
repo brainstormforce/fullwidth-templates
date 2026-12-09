@@ -1,44 +1,48 @@
-# Copyright (C) 2020 Brainstorm Force
-# This file is distributed under the same license as the Fullwidth Page Templates package.
+# Copyright (C) 2026 Brainstorm Force
+# This file is distributed under the same license as the Fullwidth Page Templates plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: Fullwidth Page Templates 1.1.0\n"
-"Report-Msgid-Bugs-To: "
-"https://wordpress.org/support/plugin/fullwidth-templates\n"
-"POT-Creation-Date: 2020-08-19 11:31:57+00:00\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2020-MO-DA HO:MI+ZONE\n"
+"Project-Id-Version: Fullwidth Page Templates 1.2.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/fullwidth-templates\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
-"Language: en\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Poedit-Country: United States\n"
-"X-Poedit-SourceCharset: UTF-8\n"
-"X-Poedit-KeywordsList: "
-"__;_e;_x:1,2c;_ex:1,2c;_n:1,2;_nx:1,2,4c;_n_noop:1,2;_nx_noop:1,2,3c;esc_"
-"attr__;esc_html__;esc_attr_e;esc_html_e;esc_attr_x:1,2c;esc_html_x:1,2c;\n"
-"X-Poedit-Basepath: ../\n"
-"X-Poedit-SearchPath-0: .\n"
-"X-Poedit-Bookmarks: \n"
-"X-Textdomain-Support: yes\n"
-"X-Generator: grunt-wp-i18n 1.0.3\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-09T12:00:00+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: fullwidth-templates\n"
 
-#: admin/bsf-analytics/class-bsf-analytics.php:216
+#. Plugin Name of the plugin
+#: fullwidth-page-template.php
+msgid "Fullwidth Page Templates"
+msgstr ""
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: fullwidth-page-template.php
+msgid "https://www.brainstormforce.com"
+msgstr ""
+
+#. Description of the plugin
+#: fullwidth-page-template.php
+msgid "Create Full width landing pages with any theme."
+msgstr ""
+
+#. Author of the plugin
+#: fullwidth-page-template.php
+msgid "Brainstorm Force"
+msgstr ""
+
 #. translators: %s product name
-msgid ""
-"Want to help make <strong>%1s</strong> even more awesome? Allow us to "
-"collect non-sensitive diagnostic data and usage information. "
+#: admin/bsf-analytics/class-bsf-analytics.php:216
+#, php-format
+msgid "Want to help make <strong>%1s</strong> even more awesome? Allow us to collect non-sensitive diagnostic data and usage information. "
 msgstr ""
 
 #: admin/bsf-analytics/class-bsf-analytics.php:219
 msgid "This will be applicable for all sites from the network."
-msgstr ""
-
-#: admin/bsf-analytics/class-bsf-analytics.php:243
-#. translators: %s usage doc link
-msgid " Know More."
 msgstr ""
 
 #: admin/bsf-analytics/class-bsf-analytics.php:251
@@ -53,8 +57,9 @@ msgstr ""
 msgid "Usage Tracking"
 msgstr ""
 
-#: admin/bsf-analytics/class-bsf-analytics.php:408
 #. translators: %s Product title
+#: admin/bsf-analytics/class-bsf-analytics.php:408
+#, php-format
 msgid "Allow %s products to track non-sensitive usage tracking data."
 msgstr ""
 
@@ -80,20 +85,4 @@ msgstr ""
 
 #: class-fullwidth-page-templates.php:23
 msgid "FW Fullwidth No Header Footer"
-msgstr ""
-
-#. Plugin Name of the plugin/theme
-msgid "Fullwidth Page Templates"
-msgstr ""
-
-#. Author URI of the plugin/theme
-msgid "https://www.brainstormforce.com"
-msgstr ""
-
-#. Description of the plugin/theme
-msgid "Create Full width landing pages with any theme."
-msgstr ""
-
-#. Author of the plugin/theme
-msgid "Brainstorm Force"
 msgstr ""

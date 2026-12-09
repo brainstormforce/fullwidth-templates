@@ -78,17 +78,17 @@ class Fullwidth_Page_Templates {
 
 	public function enqueue() {
 		if ( is_page_template( 'template-page-builder.php' ) ) {
-			wp_register_style( 'fullwidth-template', plugins_url( 'assets/css/fullwidth-template.css', __FILE__ ) );
+			wp_register_style( 'fullwidth-template', plugins_url( 'assets/css/fullwidth-template.css', __FILE__ ), array(), FPT_VER );
 			wp_enqueue_style( 'fullwidth-template' );
 		}
 
 		if ( is_page_template( 'template-page-builder-no-sidebar.php' ) ) {
-			wp_register_style( 'fullwidth-template-no-sidebar', plugins_url( 'assets/css/fullwidth-template-no-sidebar.css', __FILE__ ) );
+			wp_register_style( 'fullwidth-template-no-sidebar', plugins_url( 'assets/css/fullwidth-template-no-sidebar.css', __FILE__ ), array(), FPT_VER );
 			wp_enqueue_style( 'fullwidth-template-no-sidebar' );
 		}
 
 		if( is_page_template( 'template-page-builder-no-header-footer.php' ) ) {
-			wp_register_style( 'fullwidth-template-no-header-footer', plugins_url( 'assets/css/fullwidth-template-no-header-footer.css', __FILE__ ) );
+			wp_register_style( 'fullwidth-template-no-header-footer', plugins_url( 'assets/css/fullwidth-template-no-header-footer.css', __FILE__ ), array(), FPT_VER );
 			wp_enqueue_style( 'fullwidth-template-no-header-footer' );
 		}
 	}
