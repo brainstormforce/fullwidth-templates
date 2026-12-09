@@ -4,7 +4,7 @@
 
 Fullwidth Page Templates is a WordPress plugin by Brainstorm Force. Create full-width landing pages with any theme using page builder templates.
 
-- **Version:** 1.2.0
+- **Version:** 1.2.1
 - **Text Domain:** fullwidth-templates
 - **Main File:** fullwidth-page-template.php
 - **Requires:** WordPress, PHP 5.6+

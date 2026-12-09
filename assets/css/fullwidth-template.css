@@ -69,3 +69,12 @@ body.page-template-template-page-builder-php:not(.custom-background-image):after
 .fpt-template.fpt-template-storefront.no-wc-breadcrumb .site-header {
 	margin-bottom: 0;
 }
+
+/* Astra Theme */
+.fpt-template.fpt-template-astra.page-template-template-page-builder-php #content > .ast-container {
+	display: block;
+	max-width: 100% !important;
+	width: 100% !important;
+	padding: 0 !important;
+	margin: 0 !important;
+}
